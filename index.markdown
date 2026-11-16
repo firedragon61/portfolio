@@ -51,7 +51,7 @@ This is a course implemented in Articulate Rise 360. The SCORM package was expor
 this Moodle LMS. 3 learning activities were implemented in H5P. A collaborative workshop was held in
 Miro.
 
-[![Provide First Aid](https://knwlmesh.info/pluginfile.php/14/course/overviewfiles/course%20cover%20image%20sm.png)](https://knwlmesh.info/course/view.php?id=2)
+[![Provide First Aid](https://lms.knwlmesh.online/pluginfile.php/42/course/overviewfiles/course%20cover%20image%20sm.png)](https://lms.knwlmesh.online/course/view.php?id=3)
 
 
 ## Portfolio Piece 7
@@ -60,7 +60,7 @@ This is a course implemented in Articulate Storyline 360. A multiple choice quiz
 was created with JavaScript triggers with only 2 slides. The SCORM package was exported and uploaded to
 this Moodle LMS.
 
-[![CompTIA Security+ Acronyms](https://knwlmesh.info/pluginfile.php/28/course/overviewfiles/cybersec_sm.png)](https://knwlmesh.info/course/view.php?id=3)
+[![CompTIA Security+ Acronyms](https://lms.knwlmesh.online/pluginfile.php/171/course/overviewfiles/cybersec_sm.png)](https://lms.knwlmesh.online/course/view.php?id=24)
 
 
 ## Portfolio Piece 8
@@ -69,7 +69,7 @@ This is a course implemented in Articulate Storyline 360. A quiz with 100 multip
 was created with Articulate Quizmaker 360. The SCORM package was exported and uploaded to this Moodle
 LMS.
 
-[![CCNA 200-301 v1.1 Question Bank 1](https://knwlmesh.info/pluginfile.php/33/course/overviewfiles/CCNA_sm.png)](https://knwlmesh.info/course/view.php?id=4)
+[![CCNA 200-301 v1.1 Question Bank 1](https://lms.knwlmesh.online/pluginfile.php/54/course/overviewfiles/CCNA_sm.png)](https://lms.knwlmesh.online/course/view.php?id=6)
 
 
 ## Portfolio Piece 9
@@ -78,7 +78,7 @@ This is a course implemented in Articulate Storyline 360. A quiz with 90 multipl
 was created with Articulate Quizmaker 360. The SCORM package was exported and uploaded to this Moodle
 LMS.
 
-[![CompTIA Security+ SY0-701 Question Bank 1](https://knwlmesh.info/pluginfile.php/36/course/overviewfiles/soc_sm.png)](https://knwlmesh.info/course/view.php?id=5)
+[![CompTIA Security+ SY0-701 Question Bank 1](https://lms.knwlmesh.online/pluginfile.php/177/course/overviewfiles/soc_sm.png)](https://lms.knwlmesh.online/course/view.php?id=27)
 
 
 ## Portfolio Piece 10
@@ -87,7 +87,7 @@ This is a course implemented in Articulate Storyline 360. A quiz with 60 multipl
 bank questions was created with Articulate Quizmaker 360. The SCORM package was exported and uploaded
 to this Moodle LMS.
 
-[![Microsoft AZ-104 Question Bank 1](https://knwlmesh.info/pluginfile.php/41/course/overviewfiles/az104_sm.png)](https://knwlmesh.info/course/view.php?id=6)
+[![Microsoft AZ-104 Question Bank 1](https://lms.knwlmesh.online/pluginfile.php/165/course/overviewfiles/az104_sm.png)](https://lms.knwlmesh.online/course/view.php?id=21)
 ## Portfolio Piece 11
 ### Learning Activity App with 10,000 Questions
 This is a learning activity Android app showing 10,000 multiple choice questions. It was implemented
@@ -98,19 +98,19 @@ with React Native and Expo.
 ### Cybersecurity Essentials Series 1
 This is a microlearning course on Cyber Security implemented with the [Adapt Framework](https://www.adaptlearning.org/){:target="_blank"} using JSON code only. The SCORM package was exported and uploaded to this Moodle LMS.
 
-[![Cybersecurity Essentials Series 1](https://knwlmesh.info/pluginfile.php/50/course/overviewfiles/https_sm.png)](https://knwlmesh.info/course/view.php?id=7)
+[![Cybersecurity Essentials Series 1](https://lms.knwlmesh.online/pluginfile.php/183/course/overviewfiles/https_sm.png)](https://lms.knwlmesh.online/course/view.php?id=30)
 
 ## Portfolio Piece 13
 ### Introduction to Instructional Design
 This is a microlearning course on Instructional Design. It was done completely via vibe coding in [Claude.ai](https://claude.ai/){:target="_blank"} with claude.ai providing the HTML/CSS/Javascript files. The SCORM package was exported and uploaded to this Moodle LMS.
 
-[![Introduction to Instructional Design](https://knwlmesh.info/pluginfile.php/55/course/overviewfiles/id2.png)](https://knwlmesh.info/course/view.php?id=8)
+[![Introduction to Instructional Design](https://lms.knwlmesh.online/pluginfile.php/159/course/overviewfiles/id2.png)](https://lms.knwlmesh.online/course/view.php?id=18)
 
 ## Portfolio Piece 14
 ### Intermediate Instructional Design
 This is a long course on Instructional Design with 468 slides. This is a Proof-of-Concept (POC) project to create content using local AI (ollama + unsloth/Qwen3-14B-GGUF UD-Q4_K_XL). Each module took about 30 minutes to create approximately 45 slides in the markdown format to be used in [slidev](https://sli.dev){:target="_blank"}. The SCORM package was exported and uploaded to this Moodle LMS, with a packager developed by Google Gemini Pro.
 
-[![Introduction to Instructional Design](https://knwlmesh.info/pluginfile.php/59/course/overviewfiles/id3.png)](https://knwlmesh.info/course/view.php?id=9)
+[![Introduction to Instructional Design](https://lms.knwlmesh.online/pluginfile.php/192/course/overviewfiles/id3.png)](https://lms.knwlmesh.online/course/view.php?id=33)
 
 ## Portfolio Piece 15
 ### Introduction to VLAN
@@ -121,7 +121,7 @@ This is a course on VLAN with 368 slides. This is a Proof-of-Concept (POC) proje
 
 The SCORM package was exported and uploaded to this Moodle LMS.
 
-[![Introduction to VLAN](https://knwlmesh.info/pluginfile.php/63/course/overviewfiles/ccna_00037.png)](https://knwlmesh.info/course/view.php?id=10)
+[![Introduction to VLAN](https://lms.knwlmesh.online/pluginfile.php/60/course/overviewfiles/ccna_00037.png)](https://lms.knwlmesh.online/course/view.php?id=9)
 
 ## Portfolio Piece 16
 ### Creating a 30-Day Onboarding Plan for a Personal Care Assistant
