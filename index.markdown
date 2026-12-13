@@ -152,4 +152,19 @@ This is a TOGAF Exam Practice to reinforce the learning materials using multiple
 
 The content of this webinar is created by DeepSeek V4 Flash and imported into Microsoft Powerpoint. The voice cloning is created with the ComfyUI TTS Audio Suite. The video is created in OBS Studio by playing the presentation in Powerpoint and audio clips in sequence.
 
-{% include youtubePlayer.html id="5ex4vNM4_Yg" %}
+{% include youtubePlayer.html id="5ex4vNM4_Yg" %}<br>
+
+## Portfolio Piece 21
+### Onboarding Example 1 for an Insurance Company
+
+This is an example onboarding plan for a Learning & Development Consultant working for a marine insurance company. The plan was designed based on 1 job description and 4 types of insurance products. The plan was then used in Open Design to create the interactive onboarding app.
+
+[![Onboarding Plan for a L&D Consultant](obp1.png)](https://firedragon61.github.io/onboarding/onboarding-plan-learning-and-development-consultant)
+
+## Portfolio Piece 22
+### Onboarding Example 2 for an Insurance Company
+
+This is an example onboarding plan for an internal assessor working for a marine insurance company. The plan was designed based on 1 job description and 4 types of insurance products. The plan was then used in Open Design to create the interactive onboarding app.
+
+[![Onboarding Plan for an Internal Assessor](obp2.png)](https://firedragon61.github.io/onboarding/onboarding-plan-internal-assessor)
+
